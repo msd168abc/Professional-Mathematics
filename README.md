@@ -49,17 +49,19 @@ All 5 projects are implemented in [专业数学 - 项目式学习.ipynb](./专�
 
 **Mathematical Model**:
 * **Constraints**:
+
 $$
 \begin{aligned}
 & 2x + y \leq 100 && \text{(Machine hours)} \\
 & x + 2y \leq 80 && \text{(Labor hours)} \\
-& x \geq 0,\; y \geq 0 && \text{(Non-negativity)}
+& x \geq 0; y \geq 0 && \text{(Non-negativity)}
 \end{aligned}
 $$
 
 * **Objective Function**:
+
 $$
-\max Z = 40x + 30y \quad \text{(Maximize total profit)}
+max Z = 40x + 30y \quad \text{(Maximize total profit)}
 $$
 
 ---
@@ -71,6 +73,7 @@ $$
 * **📎 Prerequisite**: [专业数学 - 函数.ipynb](./专业数学%20-%20函数.ipynb)
 
 **Fitted Model**:
+
 $$
 y = 99.77 \times e^{-0.099x}
 $$
@@ -94,6 +97,7 @@ $$
 * **📎 Prerequisite**: [专业数学 - 函数.ipynb](./专业数学%20-%20函数.ipynb)
 
 **Fitted Model**:
+
 $$
 y = -2.63 \times \cos(0.91x + 0.76) + 11.75
 $$
@@ -113,16 +117,19 @@ $$
 
 **Sample Candidate Models**:
 * **Single Exponential Model**:
+
 $$
 y = a \times e^{bx}
 $$
 
 * **Double Exponential + Power Composite Model**:
+
 $$
 y = a \times e^{bx} + c \times e^{dx} + e \times x^f
 $$
 
 * **Double Exponential + Logarithmic Composite Model**:
+
 $$
 y = a \times e^{bx} + c \times e^{dx} + e \times \ln(x)
 $$
